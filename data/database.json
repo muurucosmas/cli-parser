@@ -1,3 +1,22 @@
 {
-  "users": []
+    "users": [
+        {
+            "name": "Alex",
+            "email": "alex@mail.com",
+            "projects": [
+                {
+                    "title": "CLI Tool",
+                    "description": "",
+                    "due_date": "",
+                    "tasks": [
+                        {
+                            "title": "Build CLI",
+                            "status": "done",
+                            "assigned_to": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
 }
